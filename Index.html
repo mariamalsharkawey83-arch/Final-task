@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مريم ابو المجد السيد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>تأثير التكنولوجيا على التعليم</h1>
+    <p>اسم الطالبة: مريم ابو المجد السيد</p>
+    <p>الرقم الجامعي: 2500097</p>
+
+    <button onclick="showMessage()">اضغط للترحيب</button>
+    <button onclick="changeColor()">تغيير لون الخلفية</button>
+    <p id="welcome"></p>
+
+    <h2>مقدمة البحث</h2>
+    <p>
+        تعتبر التكنولوجيا الحديثة من أهم الوسائل التي ساعدت في تطوير التعليم وتسهيل وصول المعلومات للطلاب في كل مكان.
+    </p>
+
+    <h2>أهمية التكنولوجيا</h2>
+    <p>
+        تساعد التكنولوجيا في جعل عملية التعلم أسرع وأكثر متعة من خلال استخدام الحاسوب والإنترنت والمنصات التعليمية.
+    </p>
+
+    <script>
+        function showMessage() {
+            alert("أهلاً بك في صفحتي!");
+            document.getElementById("welcome").innerHTML = "مرحباً بك في موقعي البحثي";
+        }
+
+        function changeColor() {
+            document.body.style.backgroundColor = "lightblue";
+        }
+    </script>
+
+</body>
+</html>
