@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    color: black;
+    margin: 20px;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: navy;
+    font-size: 28px;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px 15px;
+    font-size: 16px;
+    margin: 5px;
+}
